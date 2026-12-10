@@ -25,7 +25,7 @@ h1{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.1;margin:14px 0 18px}
 .term:after{content:"▌";animation:parp 1s steps(1) infinite}@keyframes parp{50%{opacity:0}}
 #esfera{width:100%;aspect-ratio:1/1;max-height:560px;touch-action:pan-y}
 .cinta{overflow:hidden;border-block:1px solid #1c2c4a;background:#0b1529;padding:14px 0;white-space:nowrap}
-.cinta div{display:inline-block;animation:corre 32s linear infinite}.cinta span{display:inline-block;margin:0 26px;color:#8fa9d4;font-weight:700}.cinta span:before{content:"◆ ";color:#f5b32f}
+.cinta div{display:inline-block;animation:corre 32s linear infinite}.cinta span{display:inline-flex;align-items:center;gap:9px;margin:0 24px;color:#8fa9d4;font-weight:700;vertical-align:middle}.cinta span img{width:25px;height:25px;object-fit:contain;vertical-align:middle;filter:drop-shadow(0 2px 5px #0005)}.cinta span:before{content:none}
 @keyframes corre{to{transform:translateX(-50%)}}
 section{padding:90px 0}.alt{background:#0b1529}
 h2{font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1.2;margin-bottom:10px}.sub{color:#a9bbdc;max-width:640px;margin-bottom:34px}
@@ -113,7 +113,10 @@ nav a:not(.b){display:none}section{padding:60px 0}
 <div class="acc"><a class="b" href="#cotizar">Pedir cotización →</a><a class="b2" href="https://wa.me/61406079695?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20soluciones%20para%20mi%20negocio.">WhatsApp ↗</a></div>
 </div><canvas id="esfera" role="img" aria-label="Esfera animada con nuestros servicios: Google Maps, páginas web, tiendas en línea, punto de venta, inventario, facturación electrónica, n8n, chatbots y software a medida"></canvas></div></div>
 
-<div class="cinta" aria-hidden="true"><div><span>Odoo</span><span>n8n</span><span>WhatsApp</span><span>Google Maps</span><span>Inteligencia artificial</span><span>Código de barras</span><span>Facturación electrónica</span><span>Tiendas en línea</span><span>GitHub</span><span>Software libre</span><span>Odoo</span><span>n8n</span><span>WhatsApp</span><span>Google Maps</span><span>Inteligencia artificial</span><span>Código de barras</span><span>Facturación electrónica</span><span>Tiendas en línea</span><span>GitHub</span><span>Software libre</span></div></div>
+<div class="cinta" aria-hidden="true"><div>
+<span><img src="assets/logos/odoo.svg" alt="">Odoo</span><span><img src="assets/logos/n8n.svg" alt="">n8n</span><span><img src="assets/logos/whatsapp.svg" alt="">WhatsApp</span><span><img src="assets/logos/google-maps.svg" alt="">Google Maps</span><span><img src="assets/logos/chatgpt.svg" alt="">Inteligencia artificial</span><span><img src="assets/logos/python.svg" alt="">Código y desarrollo</span><span><img src="assets/logos/odoo.svg" alt="">Facturación electrónica</span><span><img src="assets/logos/wordpress.svg" alt="">Tiendas en línea</span><span><img src="assets/logos/github.svg" alt="">GitHub</span><span><img src="assets/logos/linux.svg" alt="">Software libre</span>
+<span><img src="assets/logos/odoo.svg" alt="">Odoo</span><span><img src="assets/logos/n8n.svg" alt="">n8n</span><span><img src="assets/logos/whatsapp.svg" alt="">WhatsApp</span><span><img src="assets/logos/google-maps.svg" alt="">Google Maps</span><span><img src="assets/logos/chatgpt.svg" alt="">Inteligencia artificial</span><span><img src="assets/logos/python.svg" alt="">Código y desarrollo</span><span><img src="assets/logos/odoo.svg" alt="">Facturación electrónica</span><span><img src="assets/logos/wordpress.svg" alt="">Tiendas en línea</span><span><img src="assets/logos/github.svg" alt="">GitHub</span><span><img src="assets/logos/linux.svg" alt="">Software libre</span>
+</div></div>
 
 <section class="historia" id="soluciones"><div class="w">
 <h2>Tu negocio, paso a paso</h2><p class="sub">Baja y mira cómo funciona cada solución.</p>
@@ -147,27 +150,27 @@ nav a:not(.b){display:none}section{padding:60px 0}
 <h3>Plataformas y herramientas</h3>
 <p>Un ecosistema flexible para presencia digital, gestión, desarrollo y automatización.</p>
 <div class="logo-grid">
-<div class="logo-tile" title="Windows"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" alt="Windows" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Linux"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Google"><img src="https://cdn.simpleicons.org/google/4285F4" alt="Google" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Google Maps"><img src="https://cdn.simpleicons.org/googlemaps/4285F4" alt="Google Maps" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Odoo"><img src="https://cdn.simpleicons.org/odoo/714B67" alt="Odoo" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Joomla"><img src="https://cdn.simpleicons.org/joomla/5091CD" alt="Joomla" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="n8n"><img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Windows"><img src="assets/logos/windows.svg" alt="Windows" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Linux"><img src="assets/logos/linux.svg" alt="Linux" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Google"><img src="assets/logos/google.svg" alt="Google" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Google Maps"><img src="assets/logos/google-maps.svg" alt="Google Maps" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Odoo"><img src="assets/logos/odoo.svg" alt="Odoo" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="WordPress"><img src="assets/logos/wordpress.svg" alt="WordPress" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Joomla"><img src="assets/logos/joomla.svg" alt="Joomla" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="WhatsApp"><img src="assets/logos/whatsapp.svg" alt="WhatsApp" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Python"><img src="assets/logos/python.svg" alt="Python" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Docker"><img src="assets/logos/docker.svg" alt="Docker" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="n8n"><img src="assets/logos/n8n.svg" alt="n8n" loading="lazy" decoding="async"></div>
 </div>
 </div>
 <div class="stack-group" id="ia">
 <h3>Inteligencia artificial</h3>
 <p>Modelos y herramientas de IA para asistentes, análisis y automatización de procesos.</p>
 <div class="logo-grid ai-grid">
-<div class="logo-tile" title="ChatGPT"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Claude"><img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Gemini"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" loading="lazy" decoding="async"></div>
-<div class="logo-tile" title="Ollama"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" alt="Ollama" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="ChatGPT"><img src="assets/logos/chatgpt.svg" alt="ChatGPT" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Claude"><img src="assets/logos/claude.svg" alt="Claude" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Gemini"><img src="assets/logos/gemini.svg" alt="Gemini" loading="lazy" decoding="async"></div>
+<div class="logo-tile" title="Ollama"><img src="assets/logos/ollama.svg" alt="Ollama" loading="lazy" decoding="async"></div>
 </div>
 </div>
 </div>
@@ -210,21 +213,21 @@ addEventListener('scroll',()=>{const h=document.documentElement;document.getElem
 // esfera 3D de servicios
 const c=document.getElementById('esfera'),x=c.getContext('2d');
 const logosGlobo=[
- ['Windows','https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg'],
- ['Linux','https://cdn.simpleicons.org/linux/FCC624'],
- ['Google','https://cdn.simpleicons.org/google/4285F4'],
- ['Google Maps','https://cdn.simpleicons.org/googlemaps/4285F4'],
- ['Odoo','https://cdn.simpleicons.org/odoo/714B67'],
- ['WordPress','https://cdn.simpleicons.org/wordpress/21759B'],
- ['Joomla','https://cdn.simpleicons.org/joomla/5091CD'],
- ['WhatsApp','https://cdn.simpleicons.org/whatsapp/25D366'],
- ['Python','https://cdn.simpleicons.org/python/3776AB'],
- ['Docker','https://cdn.simpleicons.org/docker/2496ED'],
- ['n8n','https://cdn.simpleicons.org/n8n/EA4B71'],
- ['ChatGPT','https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg'],
- ['Claude','https://cdn.simpleicons.org/claude/D97757'],
- ['Gemini','https://cdn.simpleicons.org/googlegemini/8E75B2'],
- ['Ollama','https://cdn.simpleicons.org/ollama/FFFFFF']
+ ['Windows','assets/logos/windows.svg'],
+ ['Linux','assets/logos/linux.svg'],
+ ['Google','assets/logos/google.svg'],
+ ['Google Maps','assets/logos/google-maps.svg'],
+ ['Odoo','assets/logos/odoo.svg'],
+ ['WordPress','assets/logos/wordpress.svg'],
+ ['Joomla','assets/logos/joomla.svg'],
+ ['WhatsApp','assets/logos/whatsapp.svg'],
+ ['Python','assets/logos/python.svg'],
+ ['Docker','assets/logos/docker.svg'],
+ ['n8n','assets/logos/n8n.svg'],
+ ['ChatGPT','assets/logos/chatgpt.svg'],
+ ['Claude','assets/logos/claude.svg'],
+ ['Gemini','assets/logos/gemini.svg'],
+ ['Ollama','assets/logos/ollama.svg']
 ];
 const imagenesGlobo=logosGlobo.map(([nombre,url])=>{const img=new Image();img.crossOrigin='anonymous';img.src=url;return{nombre,img}});
 const pts=Array.from({length:32},(_,i)=>{const y=1-2*(i+.5)/32,r=Math.sqrt(1-y*y),a=i*2.39996;return{logo:imagenesGlobo[i%imagenesGlobo.length],x:Math.cos(a)*r,y,z:Math.sin(a)*r}});
